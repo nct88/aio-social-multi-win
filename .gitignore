@@ -34,3 +34,20 @@ desktop.ini
 # Temporary files
 tmp/
 *.tmp
+
+# Local-only sensitive content (never commit or publish)
+remote_files/
+CLAUDE.md
+AGENTS.md
+.project-memory/
+fix-bug/
+temp/
+app-config.local.json
+*.aio-session
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
